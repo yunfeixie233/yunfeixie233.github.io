@@ -200,6 +200,10 @@ span.highlight {
   font-style: italic;
 }
 
+.publication-result {
+  color: #b51e42;
+}
+
 .institution-image {
   width: 25%;
   padding: 12px 24px 12px 0;
